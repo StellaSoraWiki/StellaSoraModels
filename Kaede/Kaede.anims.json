@@ -1,0 +1,358 @@
+{
+ "id": "12101",
+ "clips": [
+  {
+   "name": "Attack",
+   "file": "Kaede/Kaede_anims/Attack.glb",
+   "face": false,
+   "duration": 4.4667,
+   "loop": false,
+   "bytes": 273756,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao4"
+   ]
+  },
+  {
+   "name": "Attack_1",
+   "file": "Kaede/Kaede_anims/Attack_1.glb",
+   "face": false,
+   "duration": 2.4167,
+   "loop": false,
+   "bytes": 368260,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Attack_2",
+   "file": "Kaede/Kaede_anims/Attack_2.glb",
+   "face": false,
+   "duration": 2.1333,
+   "loop": false,
+   "bytes": 421428,
+   "hide": [
+    "texiao",
+    "texiao2"
+   ]
+  },
+  {
+   "name": "Attack_3",
+   "file": "Kaede/Kaede_anims/Attack_3.glb",
+   "face": false,
+   "duration": 2.9333,
+   "loop": false,
+   "bytes": 400744,
+   "hide": [
+    "texiao",
+    "texiao2"
+   ]
+  },
+  {
+   "name": "Attack_3_P08",
+   "file": "Kaede/Kaede_anims/Attack_3_P08.glb",
+   "face": false,
+   "duration": 2.9167,
+   "loop": false,
+   "bytes": 401532,
+   "hide": [
+    "texiao",
+    "texiao2"
+   ]
+  },
+  {
+   "name": "Daze",
+   "file": "Kaede/Kaede_anims/Daze.glb",
+   "face": false,
+   "duration": 1.6667,
+   "loop": true,
+   "bytes": 239600,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Die",
+   "file": "Kaede/Kaede_anims/Die.glb",
+   "face": false,
+   "duration": 3.0,
+   "loop": false,
+   "bytes": 421244,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Dodge",
+   "file": "Kaede/Kaede_anims/Dodge.glb",
+   "face": false,
+   "duration": 1.0,
+   "loop": false,
+   "bytes": 316192,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "HurtA",
+   "file": "Kaede/Kaede_anims/HurtA.glb",
+   "face": false,
+   "duration": 0.6667,
+   "loop": false,
+   "bytes": 290788,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "HurtB",
+   "file": "Kaede/Kaede_anims/HurtB.glb",
+   "face": false,
+   "duration": 1.0,
+   "loop": false,
+   "bytes": 317892,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Idle",
+   "file": "Kaede/Kaede_anims/Idle.glb",
+   "face": false,
+   "duration": 2.0,
+   "loop": true,
+   "bytes": 222156,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Out01",
+   "file": "Kaede/Kaede_anims/Out01.glb",
+   "face": false,
+   "duration": 1.6,
+   "loop": false,
+   "bytes": 345104,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Ready",
+   "file": "Kaede/Kaede_anims/Ready.glb",
+   "face": false,
+   "duration": 6.1667,
+   "loop": false,
+   "bytes": 447040,
+   "hide": [
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "ReadyLoop",
+   "file": "Kaede/Kaede_anims/ReadyLoop.glb",
+   "face": false,
+   "duration": 2.0,
+   "loop": true,
+   "bytes": 239896,
+   "hide": [
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Run",
+   "file": "Kaede/Kaede_anims/Run.glb",
+   "face": false,
+   "duration": 0.7333,
+   "loop": true,
+   "bytes": 268580,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Rush",
+   "file": "Kaede/Kaede_anims/Rush.glb",
+   "face": false,
+   "duration": 0.6667,
+   "loop": true,
+   "bytes": 284864,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "RushStop",
+   "file": "Kaede/Kaede_anims/RushStop.glb",
+   "face": false,
+   "duration": 1.1667,
+   "loop": false,
+   "bytes": 286228,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Skill_Main_Shield",
+   "file": "Kaede/Kaede_anims/Skill_Main_Shield.glb",
+   "face": false,
+   "duration": 2.2667,
+   "loop": false,
+   "bytes": 374780,
+   "hide": [
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Skill_Main_ShieldSword",
+   "file": "Kaede/Kaede_anims/Skill_Main_ShieldSword.glb",
+   "face": false,
+   "duration": 3.7,
+   "loop": false,
+   "bytes": 560700,
+   "hide": [
+    "texiao",
+    "texiao2"
+   ]
+  },
+  {
+   "name": "Skill_Sup_Pierce",
+   "file": "Kaede/Kaede_anims/Skill_Sup_Pierce.glb",
+   "face": false,
+   "duration": 2.4,
+   "loop": false,
+   "bytes": 456060,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Skill_Sup_Pierce_Perk28",
+   "file": "Kaede/Kaede_anims/Skill_Sup_Pierce_Perk28.glb",
+   "face": false,
+   "duration": 3.3333,
+   "loop": false,
+   "bytes": 591432,
+   "hide": [
+    "texiao",
+    "texiao2"
+   ]
+  },
+  {
+   "name": "Skill_Sup_Throw",
+   "file": "Kaede/Kaede_anims/Skill_Sup_Throw.glb",
+   "face": false,
+   "duration": 0.8,
+   "loop": false,
+   "bytes": 325876,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Timeline",
+   "file": "Kaede/Kaede_anims/Timeline.glb",
+   "face": true,
+   "duration": 3.9333,
+   "loop": false,
+   "bytes": 445044,
+   "hide": [
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Ultra",
+   "file": "Kaede/Kaede_anims/Ultra.glb",
+   "face": false,
+   "duration": 2.3667,
+   "loop": false,
+   "bytes": 424388,
+   "hide": [
+    "texiao2",
+    "texiao5"
+   ]
+  },
+  {
+   "name": "Victory",
+   "file": "Kaede/Kaede_anims/Victory.glb",
+   "face": true,
+   "duration": 4.8333,
+   "loop": false,
+   "bytes": 356824,
+   "show": [
+    "face_05_06_sp"
+   ],
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao4",
+    "texiao5",
+    "weapon",
+    "weapon2"
+   ]
+  },
+  {
+   "name": "VictoryLoop",
+   "file": "Kaede/Kaede_anims/VictoryLoop.glb",
+   "face": true,
+   "duration": 2.0,
+   "loop": true,
+   "bytes": 235336,
+   "show": [
+    "face_05_06_sp"
+   ],
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao4",
+    "texiao5",
+    "weapon",
+    "weapon2"
+   ]
+  },
+  {
+   "name": "Walk",
+   "file": "Kaede/Kaede_anims/Walk.glb",
+   "face": false,
+   "duration": 1.2,
+   "loop": true,
+   "bytes": 273420,
+   "hide": [
+    "texiao",
+    "texiao2",
+    "texiao5"
+   ]
+  }
+ ]
+}
